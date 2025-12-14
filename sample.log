@@ -1,0 +1,4 @@
+[2024-01-01] INFO: User 192.168.1.1 logged in.
+[2024-01-01] ERROR: Connection failed from 10.0.0.5.
+[2024-01-02] INFO: User 192.168.1.2 logged out.
+[2024-01-02] WARNING: Suspicious activity from 203.0.113.10.
